@@ -1,0 +1,6 @@
+{
+  "name": "LedgerPulse — Zoho Books Prototype & MBA Design Dossier",
+  "description": "MBA Individual Assignment 1 prototype design dossier and interactive Zoho Books-benchmarked GST invoicing, ledger reconciliation, and financial analytics prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
